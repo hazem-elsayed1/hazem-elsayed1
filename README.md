@@ -1,29 +1,29 @@
-# Hazem Elsayed
+![Hazem Elsayed: AI Engineering and Applied ML](assets/banner.svg)
 
-Computer Science student at Ain Shams University focused on AI engineering. I build Python projects around machine learning evaluation, retrieval, and model serving.
+Computer Science student at Ain Shams University. I build machine learning and retrieval systems in Python and evaluate them with held-out data, tests, and CI. [LinkedIn](https://www.linkedin.com/in/hazem-elsayed-5b0940165/)
 
-## Selected projects
+## Featured projects
 
-### Financial Complaint Classifier
+### [Financial Complaint Classifier](https://github.com/hazem-elsayed1/financial-complaint-classifier)
 
-Classifies complaints into 11 financial product categories and serves the model through FastAPI, Docker, and Streamlit. On a frozen holdout of 4,142 complaints, it achieved **82.16% accuracy** and **72.14% macro-F1**.
+Classifies consumer financial complaints into 11 product categories with TF-IDF and Logistic Regression, served through FastAPI, Docker, and Streamlit.
 
-[Repository](https://github.com/hazem-elsayed1/financial-complaint-classifier) · [Watch demo](https://github.com/hazem-elsayed1/financial-complaint-classifier#demo) · [Evaluation results](https://github.com/hazem-elsayed1/financial-complaint-classifier#56-group-disjoint-evaluation-results)
+**Result:** 82.16% accuracy and 72.14% macro-F1 on a frozen, group-disjoint holdout of 4,142 complaints.
 
-### DocGround RAG
+[Watch demo](https://github.com/hazem-elsayed1/financial-complaint-classifier#demo) · [Evaluation](https://github.com/hazem-elsayed1/financial-complaint-classifier#56-group-disjoint-evaluation-results)
 
-Answers questions about a defined set of scikit-learn documentation using hybrid retrieval. It shows exact source quotes and links, with citation-location checks and a documented evaluation.
+### [DocGround RAG](https://github.com/hazem-elsayed1/docground-rag)
 
-[Repository and demo](https://github.com/hazem-elsayed1/docground-rag)
+Answers questions about four pinned scikit-learn 1.9.1 documentation chapters with hybrid retrieval, and checks every quoted passage against the exact document revision.
 
-### Customer Churn ML
+**Result:** hybrid retrieval found complete evidence for 19 of 20 answerable questions at K=10 on a 24-question development set. This is a small development sample, not a held-out estimate.
 
-Builds and evaluates a scikit-learn churn model, with threshold selection on validation data and a held-out ROC-AUC of **0.8408**.
+[Retrieval screenshot](https://raw.githubusercontent.com/hazem-elsayed1/docground-rag/main/docs/images/streamlit-sources.png) · [Development results](https://github.com/hazem-elsayed1/docground-rag#development-results)
 
-[Repository and results](https://github.com/hazem-elsayed1/customer-churn-ml)
+### [Customer Churn ML](https://github.com/hazem-elsayed1/customer-churn-ml)
 
-## Tools
+Predicts telecom customer churn with a tuned scikit-learn pipeline. The decision threshold is chosen from training-only out-of-fold predictions.
 
-Python · scikit-learn · pandas · NumPy · SQL · FastAPI · Docker · Streamlit · pytest · GitHub Actions
+**Result:** held-out ROC-AUC 0.8408 and recall 75.7% at the 0.54 threshold on 1,409 test customers.
 
-[LinkedIn](https://www.linkedin.com/in/hazem-elsayed-5b0940165/)
+[Held-out results](https://github.com/hazem-elsayed1/customer-churn-ml#held-out-test-results) · [Threshold trade-off](https://github.com/hazem-elsayed1/customer-churn-ml#precision-and-recall-across-thresholds)
